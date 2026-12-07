@@ -1,0 +1,14 @@
+[project]
+name = "ai-agent-evaluation-platform"
+version = "0.1.0"
+description = "Portfolio demo: AI Agent evaluation with metrics, traces, and quality reports"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "jsonschema>=4.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
